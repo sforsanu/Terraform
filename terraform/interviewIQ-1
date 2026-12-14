@@ -1,0 +1,33 @@
+How to create several instances in terraform with different configurations ?
+How to create 100 instances in terraform ?
+How to import modules ?
+How do you handle Terraform state file corruption?
+Your team accidentally deleted the state file — how do you recover resources?
+How do you design remote state management for a large team?
+How do you implement state locking and why is it critical?
+How do you manage multiple environments (dev, staging, prod) using Terraform?
+How do you design reusable and scalable Terraform modules?
+A resource is manually changed outside Terraform — how do you detect and fix drift?
+How do you import existing infrastructure into Terraform without downtime?
+Terraform plan shows unexpected changes — how do you debug it?
+How do you manage dependencies between resources in complex infrastructure?
+How do you optimize Terraform performance for large deployments?
+How do you handle secrets securely in Terraform?
+How do you integrate Terraform with CI/CD pipelines?
+How do you implement approval workflows for Terraform deployments?
+How do you design a rollback strategy in Terraform?
+How do you version and manage Terraform modules?
+How do you enforce coding standards and best practices in Terraform?
+How do you debug provider-related issues in Terraform?
+How do you handle API rate limits during Terraform execution?
+How do you design highly available infrastructure using Terraform?
+How do you manage Terraform workspaces effectively?
+How do you handle sensitive variables and secrets in pipelines?
+How do you test Terraform code before applying changes?
+How do you design a multi-account AWS setup using Terraform?
+How do you handle partial failures in Terraform apply?
+How do you manage large state files efficiently?
+How do you secure Terraform backend (e.g., S3 + DynamoDB)?
+How do you migrate Terraform state from local to remote backend?
+How do you troubleshoot real-time production issues caused by Terraform changes? 
+==================================================================================================================================================================================================================
